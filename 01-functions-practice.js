@@ -1,4 +1,4 @@
-/STEP 1
+//STEP 1
 
 function halfNumber(num) {
 // Calculate half of the number
